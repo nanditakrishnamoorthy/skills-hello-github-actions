@@ -1,0 +1,6 @@
+name: Post welcome commen
+on: 
+  pull_request:
+    types: [opened]
+permisions:
+  pull-requests: write
